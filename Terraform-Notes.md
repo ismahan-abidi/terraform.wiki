@@ -2,7 +2,9 @@
  **terraform ** : IAAC , l'infrastructure en tant que code (IaC)
 
 Le cycle de vie de Terraform se compose de - init, plan, apply & destroy
- **terraform init**
+ **terraform init** 
+***
+
  Terraform init initialise le répertoire (.terraform) de travail qui comprend tous les fichiers de configuration 
  **terraform plan**
 Cette commande permet de visualiser le plan d’exécution (les actions qui seront faites) sans les appliquer (mode Dry Run).
