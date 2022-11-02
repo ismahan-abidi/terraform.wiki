@@ -1,5 +1,4 @@
-
- **terraform ** : IAAC , l'infrastructure en tant que code (IaC)
+**terraform ** : IAAC , l'infrastructure en tant que code (IaC)<br/>
 
 Le cycle de vie de Terraform se compose de - init, plan, apply & destroy
  **terraform init** <br/>
